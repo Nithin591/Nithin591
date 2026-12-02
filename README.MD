@@ -1,57 +1,34 @@
-Hi, I'm Nithin K N 👋
+# Hi, I'm Nithin K N 👋
 
-Java Full Stack Developer Aspirant | Computer Science Graduate
+### Java Full Stack Developer | BE Computer Science Engineering
 
-Welcome to my GitHub profile!
+I'm an aspiring Software Developer passionate about building web applications and solving real-world problems.
 
-I'm a Computer Science and Engineering graduate interested in building software applications and solving real-world problems through programming.
-
-- 🎓 B.E. in Computer Science and Engineering (2024)
-- 💻 Learning Java Full Stack Development
-- 🌱 Currently learning Spring Boot, MySQL and JavaScript
-- 🔭 Working on ShopKart E-commerce Application
+- 🎓 BE in Computer Science and Engineering (2024)
+- 💻 Interested in Java Full Stack Development
+- 🌱 Currently improving my Java, Spring Boot and SQL skills
+- 🚀 Building real-world projects to improve my development skills
 - 📍 Bengaluru, India
 
-🛠️ Technical Skills
+### 🛠️ Technical Skills
 
-- Programming Language: Java
-- Frontend: HTML, CSS, JavaScript
-- Backend: Spring Boot, JDBC
-- Database: MySQL, SQL
-- Tools: Git, GitHub, Eclipse, VS Code
+- **Programming:** Java, JavaScript
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Java, Spring Boot
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Eclipse, VS Code
 
-🚀 My Projects
+### 📂 Projects
 
-1. ShopKart – E-commerce Application
+**1. ShopKart – E-commerce Application**
+- Developed using Java Spring Boot, MySQL, HTML, CSS and JavaScript.
+- Features include user registration, login, product listing, shopping cart and order management.
 
-- Java and Spring Boot
-- MySQL Database
-- User Registration and Login
-- Product Management
-- Shopping Cart
-- Order Management
+**2. BloodSample**
+- Java-based project.
 
-2. BloodSample Management
+### 📫 Connect with Me
 
-- Java-based project
-
-3. Dashboard
-
-- Java-based project
-
-📚 Currently Learning
-
-- Advanced Java
-- Spring Boot
-- REST API
-- Data Structures and Algorithms
-- React.js
-
-🤝 Connect With Me
-
+- LinkedIn: https://www.linkedin.com/in/nithin-kn
 - GitHub: https://github.com/Nithin591
-- LinkedIn: https://www.linkedin.com/in/nithinkn-kn
-
----
-
-⭐ Thanks for visiting my profile!
+- Email: nithinnithinkn68@gmail.com
