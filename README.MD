@@ -12,7 +12,7 @@ I'm an aspiring Software Developer passionate about building web applications an
 
 ### 🛠️ Technical Skills
 
-- **Programming:** Java, JavaScript
+- **Programming:** Java, SQL, HTML. CSS, JavaScript, Git, GitHub
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** Java, Spring Boot
 - **Database:** MySQL
