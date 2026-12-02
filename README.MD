@@ -50,7 +50,7 @@ I'm a Computer Science and Engineering graduate interested in building software 
 🤝 Connect With Me
 
 - GitHub: https://github.com/Nithin591
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn: https://www.linkedin.com/in/nithinkn-kn
 
 ---
 
