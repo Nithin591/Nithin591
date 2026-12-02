@@ -40,3 +40,13 @@ I'm an aspiring Software Developer passionate about building web applications an
 - LinkedIn: https://www.linkedin.com/in/nithin-kn
 - GitHub: https://github.com/Nithin591
 - Email: nithinnithinkn68@gmail.com
+
+## 🚀 My Projects
+
+### 🛒 ShopKart – E-commerce Application
+- Developed using Java and Spring Boot.
+- Backend: Spring Boot, REST APIs, MySQL.
+- Frontend: HTML, CSS, JavaScript.
+- Features: User registration, login, product browsing, cart and order management.
+
+🔗 **GitHub Repository:** [ShopKart-Ecommerce](https://github.com/Nithin591/ShopKart-Ecommerce)
