@@ -37,7 +37,7 @@ I'm an aspiring Software Developer passionate about building web applications an
 
 ### 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/nithin-kn
+- LinkedIn: https://www.linkedin.com/in/nithinkn-kn
 - GitHub: https://github.com/Nithin591
 - Email: nithinnithinkn68@gmail.com
 
